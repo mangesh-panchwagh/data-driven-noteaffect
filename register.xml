@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Regression Suite">
+	<parameter name="browser" value="chrome"></parameter>
+	<parameter name="url" value="https://eventtest.noteaffect.com/"></parameter>
+	
+	<parameter name="firstname" value="Mangesh"></parameter>
+	<parameter name="lastname" value="Panchwagh"></parameter>
+	<parameter name="email" value="mangesh013@gmail.com"></parameter>
+	<parameter name="passwd" value="Pass123!"></parameter>
+	<parameter name="confirmPasswd" value="Pass123!2"></parameter>
+	
+	<parameter name="invalidEmail" value="mangesh013"></parameter>
+	
+	<test thread-count="5" name="Test">
+		<classes>
+			<class name="test.RegisterTest">
+				<methods>
+					<include name="enterRegistrationDetails"></include>
+					<include name="psswordMismatchErrorCheck"></include>
+					<include name="registerBtnClickAllFieldsEmpty"></include>
+					<include name="invlidEmailCheckTest"></include>
+					<include name="privacyStatement"></include>
+					<include name="closeprivacyPolicy"></include>
+				</methods>
+			</class>
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

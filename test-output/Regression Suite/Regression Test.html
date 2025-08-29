@@ -1,0 +1,197 @@
+<html>
+<head>
+<title>TestNG:  Regression Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Regression Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>9/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Nov 05 17:53:51 IST 2024</td>
+</tr>
+<tr><td>Total time:</td><td>4 seconds (4999 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='test.BaseValidation.pageTitleValidation()'><b>pageTitleValidation</b><br>Test class: test.BaseValidation<br/>
+<a href="#Output-606775513" onClick='toggleBox("Output-606775513", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-606775513" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-606775513">
+Expected Result : Log in - NoteAffect<br/>
+Actual Result : Log in - NoteAffect<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.BaseValidation@36ebc363</td></tr>
+<tr>
+<td title='test.LoginTest.InvalidUserNameValidPasswordTest()'><b>InvalidUserNameValidPasswordTest</b><br>Test class: test.LoginTest<br>Parameters: invalid-mangesh013@gmail.com, Pass123!<br/>
+<a href="#Output-1241938981" onClick='toggleBox("Output-1241938981", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1241938981" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1241938981">
+username : invalid-mangesh013@gmail.com<br/>
+password : Pass123!<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.LoginTest@45752059</td></tr>
+<tr>
+<td title='test.LoginTest.validUserNameValidPasswordTest()'><b>validUserNameValidPasswordTest</b><br>Test class: test.LoginTest<br>Parameters: mangesh013@gmail.com, Pass123!<br/>
+<a href="#Output-1962398162" onClick='toggleBox("Output-1962398162", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1962398162" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1962398162">
+username : mangesh013@gmail.com<br/>
+password : Pass123!<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.LoginTest@45752059</td></tr>
+<tr>
+<td title='test.LoginTest.validUserNameBlankPasswordTest()'><b>validUserNameBlankPasswordTest</b><br>Test class: test.LoginTest<br>Parameters: mangesh013@gmail.com<br/>
+<a href="#Output-2048102341" onClick='toggleBox("Output-2048102341", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2048102341" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2048102341">
+username : mangesh013@gmail.com<br/>
+password : <br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.LoginTest@45752059</td></tr>
+<tr>
+<td title='test.LoginTest.BlankUsernameValidPasswordTest()'><b>BlankUsernameValidPasswordTest</b><br>Test class: test.LoginTest<br>Parameters: Pass123!<br/>
+<a href="#Output-40875560" onClick='toggleBox("Output-40875560", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-40875560" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-40875560">
+username : <br/>
+password : Pass123!<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.LoginTest@45752059</td></tr>
+<tr>
+<td title='test.LoginTest.InvalidUserNameInValidPasswordTest()'><b>InvalidUserNameInValidPasswordTest</b><br>Test class: test.LoginTest<br>Parameters: invalid-mangesh013@gmail.com, invalid-Pass123!<br/>
+<a href="#Output-61137731" onClick='toggleBox("Output-61137731", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-61137731" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-61137731">
+username : invalid-mangesh013@gmail.com<br/>
+password : invalid-Pass123!<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.LoginTest@45752059</td></tr>
+<tr>
+<td title='test.LoginTest.validUserNameInValidPasswordTest()'><b>validUserNameInValidPasswordTest</b><br>Test class: test.LoginTest<br>Parameters: mangesh013@gmail.com, invalid-Pass123!<br/>
+<a href="#Output-1395073533" onClick='toggleBox("Output-1395073533", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1395073533" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1395073533">
+username : mangesh013@gmail.com<br/>
+password : invalid-Pass123!<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.LoginTest@45752059</td></tr>
+<tr>
+<td title='test.LoginTest.BlankUsernameBlankpasswordTest()'><b>BlankUsernameBlankpasswordTest</b><br>Test class: test.LoginTest<br/>
+<a href="#Output-1832283291" onClick='toggleBox("Output-1832283291", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1832283291" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1832283291">
+username : <br/>
+password : <br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.LoginTest@45752059</td></tr>
+<tr>
+<td title='test.BaseValidation.urlValidation()'><b>urlValidation</b><br>Test class: test.BaseValidation<br/>
+<a href="#Output-935160003" onClick='toggleBox("Output-935160003", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-935160003" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-935160003">
+Expected Result : https://eventtest.noteaffect.com/Account/Login?ReturnUrl=%2Fapp<br/>
+Actual Result : https://eventtest.noteaffect.com/Account/Login?ReturnUrl=%2Fapp<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>test.BaseValidation@36ebc363</td></tr>
+</table><p>
+</body>
+</html>

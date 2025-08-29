@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[First Name : Mangesh]]>
+    </line>
+    <line>
+      <![CDATA[Last Name : Panchwagh]]>
+    </line>
+    <line>
+      <![CDATA[Email Id : mangesh013@gmail.com]]>
+    </line>
+    <line>
+      <![CDATA[Password : Pass123!]]>
+    </line>
+    <line>
+      <![CDATA[Confirm Password : Pass123!2]]>
+    </line>
+    <line>
+      <![CDATA[expected Confirm Password Error Message : The password and confirmation password do not match.]]>
+    </line>
+    <line>
+      <![CDATA[actual Confirm Password Error Message : The password and confirmation password do not match.]]>
+    </line>
+    <line>
+      <![CDATA[expected First Name Error Message : The First name field is required.]]>
+    </line>
+    <line>
+      <![CDATA[actual First Name Error Message : The First name field is required.]]>
+    </line>
+    <line>
+      <![CDATA[expected Last Name Error Message : The Last name field is required.]]>
+    </line>
+    <line>
+      <![CDATA[actual Last Name Error Message : The Last name field is required.]]>
+    </line>
+    <line>
+      <![CDATA[expected Email Error Message : The Email field is required.]]>
+    </line>
+    <line>
+      <![CDATA[actual Email Error Message : The Email field is required.]]>
+    </line>
+    <line>
+      <![CDATA[expected Password Error Message : The Password field is required.]]>
+    </line>
+    <line>
+      <![CDATA[actual Password Error Message : The Password field is required.]]>
+    </line>
+    <line>
+      <![CDATA[Email Id : mangesh013]]>
+    </line>
+    <line>
+      <![CDATA[Error message for invalid email : The Email field is not a valid e-mail address.]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-29T15:38:09 IST" name="Regression Suite" finished-at="2025-08-29T15:38:19 IST" duration-ms="10115">
+    <groups>
+    </groups>
+    <test started-at="2025-08-29T15:38:09 IST" name="Test" finished-at="2025-08-29T15:38:19 IST" duration-ms="10115">
+      <class name="test.RegisterTest">
+        <test-method is-config="true" signature="beforeTest(java.lang.String,java.lang.String)[pri:0, instance:test.RegisterTest@33d512c1]" started-at="2025-08-29T15:38:09 IST" name="beforeTest" finished-at="2025-08-29T15:38:13 IST" duration-ms="4480" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://eventtest.noteaffect.com/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="enterRegistrationDetails(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:test.RegisterTest@33d512c1]" started-at="2025-08-29T15:38:13 IST" name="enterRegistrationDetails" finished-at="2025-08-29T15:38:17 IST" duration-ms="3618" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Mangesh]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Panchwagh]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[mangesh013@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Pass123!]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Pass123!2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[First Name : Mangesh]]>
+            </line>
+            <line>
+              <![CDATA[Last Name : Panchwagh]]>
+            </line>
+            <line>
+              <![CDATA[Email Id : mangesh013@gmail.com]]>
+            </line>
+            <line>
+              <![CDATA[Password : Pass123!]]>
+            </line>
+            <line>
+              <![CDATA[Confirm Password : Pass123!2]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- enterRegistrationDetails -->
+        <test-method signature="psswordMismatchErrorCheck()[pri:0, instance:test.RegisterTest@33d512c1]" started-at="2025-08-29T15:38:17 IST" name="psswordMismatchErrorCheck" finished-at="2025-08-29T15:38:17 IST" duration-ms="63" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[expected Confirm Password Error Message : The password and confirmation password do not match.]]>
+            </line>
+            <line>
+              <![CDATA[actual Confirm Password Error Message : The password and confirmation password do not match.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- psswordMismatchErrorCheck -->
+        <test-method signature="registerBtnClickAllFieldsEmpty()[pri:0, instance:test.RegisterTest@33d512c1]" started-at="2025-08-29T15:38:17 IST" name="registerBtnClickAllFieldsEmpty" finished-at="2025-08-29T15:38:18 IST" duration-ms="1221" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[expected First Name Error Message : The First name field is required.]]>
+            </line>
+            <line>
+              <![CDATA[actual First Name Error Message : The First name field is required.]]>
+            </line>
+            <line>
+              <![CDATA[expected Last Name Error Message : The Last name field is required.]]>
+            </line>
+            <line>
+              <![CDATA[actual Last Name Error Message : The Last name field is required.]]>
+            </line>
+            <line>
+              <![CDATA[expected Email Error Message : The Email field is required.]]>
+            </line>
+            <line>
+              <![CDATA[actual Email Error Message : The Email field is required.]]>
+            </line>
+            <line>
+              <![CDATA[expected Password Error Message : The Password field is required.]]>
+            </line>
+            <line>
+              <![CDATA[actual Password Error Message : The Password field is required.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- registerBtnClickAllFieldsEmpty -->
+        <test-method signature="invlidEmailCheckTest(java.lang.String)[pri:0, instance:test.RegisterTest@33d512c1]" started-at="2025-08-29T15:38:18 IST" name="invlidEmailCheckTest" finished-at="2025-08-29T15:38:18 IST" duration-ms="154" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[mangesh013]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Email Id : mangesh013]]>
+            </line>
+            <line>
+              <![CDATA[Error message for invalid email : The Email field is not a valid e-mail address.]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- invlidEmailCheckTest -->
+        <test-method signature="privacyStatement()[pri:0, instance:test.RegisterTest@33d512c1]" started-at="2025-08-29T15:38:18 IST" name="privacyStatement" finished-at="2025-08-29T15:38:18 IST" duration-ms="80" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- privacyStatement -->
+        <test-method signature="closeprivacyPolicy()[pri:0, instance:test.RegisterTest@33d512c1]" started-at="2025-08-29T15:38:18 IST" name="closeprivacyPolicy" finished-at="2025-08-29T15:38:19 IST" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeprivacyPolicy -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:test.RegisterTest@33d512c1]" started-at="2025-08-29T15:38:19 IST" name="afterTest" finished-at="2025-08-29T15:38:19 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- test.RegisterTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Regression Suite -->
+</testng-results>
