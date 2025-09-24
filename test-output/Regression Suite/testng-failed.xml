@@ -96,16 +96,16 @@
           <include name="afterTest"/>
           <include name="OpenBroadcasterWindow"/>
           <include name="beforeTest"/>
-          <include name="verifyHederEventManagement"/>
           <include name="ViewQRCodeClick"/>
+          <include name="verifyHederEventManagement"/>
           <include name="verifyPageHeading"/>
           <include name="OpenPresentation"/>
         </methods>
       </class> <!-- test.EventManagementTest -->
       <class name="test.pollBuilderTest">
         <methods>
-          <include name="clickOnPollBuilder"/>
           <include name="clickAddNewButton"/>
+          <include name="clickOnPollBuilder"/>
           <include name="createRatingQuestion"/>
           <include name="afterTest"/>
           <include name="addNewQuestionTxt"/>
@@ -118,32 +118,34 @@
       <class name="test.HomePageTest">
         <methods>
           <include name="verifyAdminLogin"/>
-          <include name="afterTest"/>
           <include name="verifyAdminToolsSubTabsPresent"/>
+          <include name="afterTest"/>
           <include name="beforeTest"/>
           <include name="verifyAdminLoginTitle"/>
-          <include name="verifyllTabsPresent"/>
           <include name="verifyPresenterToolsSubTabsPresent"/>
+          <include name="verifyllTabsPresent"/>
         </methods>
       </class> <!-- test.HomePageTest -->
-      <class name="test.LoginTest">
-        <methods>
-          <include name="InvalidUserNameInValidPasswordTest" invocation-numbers="0"/>
-          <include name="BlankUsernameBlankpasswordTest"/>
-          <include name="afterTest"/>
-          <include name="validUserNameBlankPasswordTest" invocation-numbers="0"/>
-          <include name="InvalidUserNameValidPasswordTest" invocation-numbers="0"/>
-          <include name="beforeTest"/>
-          <include name="validUserNameValidPasswordTest" invocation-numbers="0"/>
-          <include name="validUserNameInValidPasswordTest" invocation-numbers="0"/>
-          <include name="BlankUsernameValidPasswordTest" invocation-numbers="0"/>
-        </methods>
-      </class> <!-- test.LoginTest -->
     </classes>
   </test> <!-- Firefox Test(failed) -->
   <test thread-count="5" name="Edge Test(failed)">
     <parameter name="browser" value="edge"/>
     <classes>
+      <class name="test.BaseTest">
+        <methods>
+          <include name="afterTest"/>
+          <include name="beforeTest"/>
+        </methods>
+      </class> <!-- test.BaseTest -->
+      <class name="test.BaseValidation">
+        <methods>
+          <include name="afterTest"/>
+          <include name="urlValidation"/>
+          <include name="beforeTest"/>
+          <include name="validationErrorCheck"/>
+          <include name="pageTitleValidation"/>
+        </methods>
+      </class> <!-- test.BaseValidation -->
       <class name="test.RegisterTest">
         <methods>
           <include name="closeprivacyPolicy"/>
@@ -152,7 +154,7 @@
           <include name="registerBtnClickAllFieldsEmpty"/>
           <include name="beforeTest"/>
           <include name="privacyStatement"/>
-          <include name="enterRegistrationDetails" invocation-numbers="0"/>
+          <include name="enterRegistrationDetails"/>
           <include name="psswordMismatchErrorCheck"/>
         </methods>
       </class> <!-- test.RegisterTest -->
@@ -193,15 +195,15 @@
       </class> <!-- test.HomePageTest -->
       <class name="test.LoginTest">
         <methods>
-          <include name="InvalidUserNameInValidPasswordTest" invocation-numbers="0"/>
+          <include name="InvalidUserNameInValidPasswordTest"/>
           <include name="afterTest"/>
           <include name="BlankUsernameBlankpasswordTest"/>
-          <include name="validUserNameBlankPasswordTest" invocation-numbers="0"/>
-          <include name="InvalidUserNameValidPasswordTest" invocation-numbers="0"/>
+          <include name="validUserNameBlankPasswordTest"/>
+          <include name="InvalidUserNameValidPasswordTest"/>
           <include name="beforeTest"/>
-          <include name="validUserNameValidPasswordTest" invocation-numbers="0"/>
-          <include name="validUserNameInValidPasswordTest" invocation-numbers="0"/>
-          <include name="BlankUsernameValidPasswordTest" invocation-numbers="0"/>
+          <include name="validUserNameValidPasswordTest"/>
+          <include name="validUserNameInValidPasswordTest"/>
+          <include name="BlankUsernameValidPasswordTest"/>
         </methods>
       </class> <!-- test.LoginTest -->
     </classes>
