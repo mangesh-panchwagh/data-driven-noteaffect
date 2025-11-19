@@ -7,13 +7,14 @@
   <parameter name="adminPassword" value="Pass123!"/>
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="test.EventManagementTest">
+      <class name="test.HomePageTest">
         <methods>
+          <include name="verifyAdminLogin" invocation-numbers="0"/>
           <include name="afterTest"/>
+          <include name="verifyAdminToolsSubTabsPresent"/>
           <include name="beforeTest"/>
-          <include name="ViewQRCodeClick"/>
         </methods>
-      </class> <!-- test.EventManagementTest -->
+      </class> <!-- test.HomePageTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

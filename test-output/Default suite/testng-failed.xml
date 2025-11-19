@@ -3,13 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="test.BaseValidation">
+      <class name="test.HomePageTest">
         <methods>
+          <include name="verifyAdminLogin"/>
+          <include name="verifyAdminToolsSubTabsPresent"/>
           <include name="afterTest"/>
           <include name="beforeTest"/>
-          <include name="pageTitleValidation"/>
+          <include name="verifyAdminLoginTitle"/>
+          <include name="verifyPresenterToolsSubTabsPresent"/>
+          <include name="verifyllTabsPresent"/>
         </methods>
-      </class> <!-- test.BaseValidation -->
+      </class> <!-- test.HomePageTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
